@@ -20,6 +20,3 @@ I am a Developper at the National Bank of Belgium with a interest on graphs neur
 
 <!-- [![Victor's GitHub stats](https://github-readme-stats.vercel.app/api?username=victordujardin&theme=radical)](https://github.com/victordujardin/github-readme-stats) -->
 
-<a href="https://www.uclouvain.be/en/research-institutes/lidam/isba">
-  <img src="https://custom-icon-badges.demolab.com/badge/Place-Université Catholique de Louvain-3c6382?style=for-the-badge&logo=milestone&logoColor=white">
-</a>
