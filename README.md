@@ -4,7 +4,6 @@ I am a Developper at the National Bank of Belgium with a interest on graphs neur
 
 - 🔗 LinkedIn: [Victor Dujardin](https://www.linkedin.com/in/victor--dujardin/)
 - 📝 Personal Website: [victordujardin.github.io](https://victordujardin.github.io)
-- 📫 Email: victor.dujardin@nbb.be
 
 # 💻 Tech Stack:
 
