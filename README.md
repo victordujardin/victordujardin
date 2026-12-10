@@ -1,10 +1,10 @@
 ### Hello, I am Victor.
 
-I am a PhD student at <img src="assets/images/UCLouvain_Logo_Impression_Positif_CMJN.jpg" alt="UCLouvain" height="10"/> in Data Science with a interest on graphs neural networks (GNN) and Generative models. Feel free to have a look to my different public repos !
+I am a Developper at the National Bank of Belgium with a interest on graphs neural networks (GNN) and Generative models. Feel free to have a look to my different public repos !
 
 - 🔗 LinkedIn: [Victor Dujardin](https://www.linkedin.com/in/victor--dujardin/)
 - 📝 Personal Website: [victordujardin.github.io](https://victordujardin.github.io)
-- 📫 Email: victor.dujardin@uclouvain.be
+- 📫 Email: victor.dujardin@nbb.be
 
 # 💻 Tech Stack:
 
